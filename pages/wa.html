@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>CGPSG</title>
+    <style>
+        body{font-family:Arial,Helvetica,sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;background:#f7f7f7;color:#003d7a}
+        .box{background:#fff;padding:1.5rem 1.75rem;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.08);text-align:center}
+        a{color:#2d7d5c;text-decoration:none;font-weight:600}
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>CGPSG</h1>
+        <p>Te redirigimos a WhatsApp...</p>
+        <p id="link"><a href="#">Abrir chat</a></p>
+    </div>
+
+    <script>
+        function getQuery() {
+            const params = new URLSearchParams(location.search);
+            return {
+                phone: params.get('phone') || '',
+                text: params.get('text') || ''
+            };
+        }
+
+        const q = getQuery();
+        const waUrl = q.phone ?
+            'https://wa.me/' + encodeURIComponent(q.phone) + (q.text ? '?text=' + encodeURIComponent(q.text) : '') :
+            'https://web.whatsapp.com/';
+
+        const linkEl = document.querySelector('#link a');
+        linkEl.href = waUrl;
+
+        // Auto redirect after short delay (allow tab title to show)
+        setTimeout(() => {
+            window.location.href = waUrl;
+        }, 600);
+    </script>
+</body>
+</html>

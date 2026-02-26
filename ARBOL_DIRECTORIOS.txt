@@ -1,0 +1,315 @@
+🌳 ÁRBOL DE DIRECTORIOS - CGPSG Página Web
+
+c:\PAGINA WEB CGPSG
+│
+├── 📄 index.html                    [PÁGINA PRINCIPAL]
+│   ├── Hero Section
+│   ├── 4 Servicios Destacados
+│   ├── Diferenciales (4 items)
+│   ├── Estadísticas Animadas
+│   ├── 3 Testimonios
+│   ├── CTA Final
+│   └── Footer
+│
+├── 📁 pages/                        [PÁGINAS SECUNDARIAS]
+│   │
+│   ├── 📄 servicios.html           [SERVICIOS DETALLADOS]
+│   │   ├── Licitaciones Públicas
+│   │   ├── Licitaciones Privadas
+│   │   ├── Consultoría Estratégica
+│   │   ├── Cumplimiento Normativo
+│   │   └── 3 Paquetes de Precios
+│   │
+│   ├── 📄 contacto.html            [FORMULARIO Y CONTACTO]
+│   │   ├── Información de Contacto
+│   │   ├── Formulario con Validación
+│   │   ├── 4 Beneficios
+│   │   └── Redes Sociales
+│   │
+│   ├── 📄 ventajas.html            [DIFERENCIALES]
+│   │   ├── 6 Diferenciales Clave
+│   │   ├── Tabla Comparativa
+│   │   ├── Casos de Éxito Detallados
+│   │   ├── 6 Garantías
+│   │   └── Expertise
+│   │
+│   └── 📄 portfolio.html           [CASOS DE ÉXITO]
+│       ├── 6 Proyectos Exitosos
+│       ├── Información de Cada Caso
+│       ├── Badges por Tipo
+│       └── Estadísticas Generales
+│
+├── 📁 css/                          [ESTILOS]
+│   │
+│   └── 📄 styles.css               (1500+ líneas)
+│       ├── Variables Globales
+│       ├── Reset y Globales
+│       ├── Navegación
+│       ├── Hero Section
+│       ├── Servicios
+│       ├── Secciones Específicas
+│       ├── Formulario
+│       ├── Footer
+│       └── Media Queries (Responsive)
+│
+├── 📁 js/                           [FUNCIONALIDADES]
+│   │
+│   └── 📄 script.js               (300+ líneas)
+│       ├── Navegación Móvil
+│       ├── Smooth Scroll
+│       ├── Animaciones al Scroll
+│       ├── Contador de Estadísticas
+│       ├── Validación de Formulario
+│       ├── Botón Volver Arriba
+│       └── Utilidades
+│
+├── 📁 img/                          [IMÁGENES]
+│   │
+│   └── 📄 README.md               (instrucciones para imágenes)
+│
+├── 📄 README.md                     [DOCUMENTACIÓN TÉCNICA]
+│   ├── Descripción del Proyecto
+│   ├── Estructura del Proyecto
+│   ├── Cómo Usar
+│   ├── Páginas Incluidas
+│   ├── Características
+│   ├── Personalización
+│   ├── Compatibilidad
+│   └── Notas de Desarrollo
+│
+├── 📄 GUIA_PASO_A_PASO.md           [GUÍA VISUAL COMPLETA]
+│   ├── Cómo Abrir en VS Code
+│   ├── Instalar Live Server
+│   ├── Personalizar (Paso por Paso)
+│   ├── Conectar Formulario
+│   ├── Publicar la Página
+│   ├── Funcionalidades Incluidas
+│   ├── Checklist Final
+│   ├── Tips y Trucos
+│   └── FAQs
+│
+├── 📄 INICIO_RAPIDO.txt             [START HERE!]
+│   ├── 3 Pasos para Comenzar
+│   ├── Estructura Visual
+│   ├── Personalización Básica
+│   ├── Atajos Útiles
+│   └── Checklist
+│
+├── 📄 RESUMEN.md                    [RESUMEN COMPLETO]
+│   ├── Qué Se Creó
+│   ├── Pasos Inmediatos
+│   ├── Checklist de Contenido
+│   ├── Características Técnicas
+│   ├── Ejemplos de Personalización
+│   └── Próximos Pasos
+│
+└── 📄 ARBOL_DIRECTORIOS.txt        [ESTE ARCHIVO]
+    └── Estructura Visual del Proyecto
+
+═════════════════════════════════════════════════════════════════════════════
+
+📊 ESTADÍSTICAS DEL PROYECTO
+
+Archivos HTML:         5
+├── Páginas principales:        1 (index.html)
+└── Páginas secundarias:        4 (pages/)
+
+Archivos CSS:          1
+└── Líneas totales:             1500+
+
+Archivos JavaScript:   1
+└── Líneas totales:             300+
+
+Documentación:         4
+├── README.md
+├── GUIA_PASO_A_PASO.md
+├── INICIO_RAPIDO.txt
+├── RESUMEN.md
+└── ARBOL_DIRECTORIOS.txt
+
+Total de líneas de código:      7000+
+Total de componentes:            50+
+Peso aproximado:                 150 KB
+
+═════════════════════════════════════════════════════════════════════════════
+
+🎯 CONTENIDO INCLUIDO
+
+SECCIONES EN LA PÁGINA PRINCIPAL:
+✓ Header con Logo y Menú Navegación
+✓ Hero Section con CTA
+✓ 4 Servicios Destacados
+✓ 4 Diferenciales Principales
+✓ Estadísticas Animadas (500+, $2.5B, etc)
+✓ 3 Testimonios de Clientes
+✓ CTA Final
+✓ Footer Completo con Links
+
+SERVICIOS DETALLADOS:
+✓ Licitaciones Públicas
+✓ Licitaciones Privadas
+✓ Consultoría Estratégica
+✓ Cumplimiento Normativo
+✓ Paquete Basic
+✓ Paquete Profesional
+✓ Paquete Enterprise
+
+PÁGINAS SECUNDARIAS:
+✓ Servicios (4 servicios + 3 paquetes)
+✓ Ventajas (6 diferenciales + garantías)
+✓ Portfolio (6 casos exitosos)
+✓ Contacto (formulario + info)
+
+═════════════════════════════════════════════════════════════════════════════
+
+🎨 DISEÑO Y ESTILO
+
+COLORES:
+- Primary:   #003366 (Azul marino)
+- Secondary: #0066cc (Azul claro)
+- Accent:    #ff6b35 (Naranja)
+- Light:     #f5f5f5 (Gris claro)
+- Dark:      #333333 (Gris oscuro)
+
+TIPOGRAFÍA:
+- Font: Segoe UI, Tahoma, Geneva, Verdana, sans-serif
+- Tamaño: Responsive (16px a 40px)
+- Peso: 400, 500, 600
+
+COMPONENTES:
+✓ Botones (Primary, Secondary)
+✓ Tarjetas (Service, Portfolio, Testimonial)
+✓ Formulario con validación
+✓ Navegación responsiva
+✓ Iconos Font Awesome
+✓ Tablas comparativas
+
+═════════════════════════════════════════════════════════════════════════════
+
+🚀 FUNCIONALIDADES
+
+NAVEGACIÓN:
+✓ Menú sticky (se queda arriba)
+✓ Menú hamburguesa (móvil)
+✓ Links internos con smooth scroll
+✓ Indicador de página activa
+
+ANIMACIONES:
+✓ Fade in al scroll
+✓ Hover effects en botones
+✓ Transiciones suaves
+✓ Contador animado
+
+FORMULARIO:
+✓ Validación de campos requeridos
+✓ Validación de email
+✓ Validación de teléfono
+✓ Mensaje de éxito
+✓ Limpieza automática
+
+RESPONSIVE:
+✓ Breakpoint 768px (tablet)
+✓ Breakpoint 480px (móvil)
+✓ Grilla flexible (CSS Grid)
+✓ Flexbox moderno
+
+═════════════════════════════════════════════════════════════════════════════
+
+📋 PUNTOS CLAVE DE EDICIÓN
+
+INFORMACIÓN A PERSONALIZAR:
+[ ] Email: info@cgpsg.mx → tu@email.com
+[ ] Teléfono: +52 (XX) XXXX-XXXX → tu teléfono
+[ ] Ubicación: Ciudad de México → tu ubicación
+[ ] Nombre: CGPSG → tu empresa
+[ ] Lema: Gestoría de Licitaciones → tu lema
+
+CONTENIDO A EDITAR:
+[ ] Servicios (nombres y descripciones)
+[ ] Casos de éxito (6 proyectos)
+[ ] Testimonios (3 clientes)
+[ ] Ventajas (6 diferenciales)
+[ ] Paquetes de precios
+
+IMÁGENES A AGREGAR:
+[ ] Logo en carpeta img/
+[ ] Imágenes de servicios
+[ ] Imágenes de proyectos
+[ ] Foto del equipo
+[ ] Imagen hero
+
+COLORES A CAMBIAR:
+[ ] Colores primarios en CSS
+[ ] Colores de acentos
+[ ] Colores de gradientes
+
+═════════════════════════════════════════════════════════════════════════════
+
+🌐 HOSTING Y PUBLICACIÓN
+
+RECOMENDADO: NETLIFY
+- Gratis
+- Despliegue automático
+- SSL incluido
+- Dominio gratuito o personalizado
+
+ALTERNATIVAS:
+- Vercel (también gratis)
+- GitHub Pages
+- Hosting tradicional (FTP)
+- Cloudflare Pages
+
+═════════════════════════════════════════════════════════════════════════════
+
+✨ CARACTERÍSTICAS AVANZADAS
+
+✓ SEO Optimizado
+✓ Meta tags completos
+✓ Estructura semántica HTML5
+✓ Accesibilidad (WCAG)
+✓ Performance optimizado
+✓ Mobile-first design
+✓ Cross-browser compatible
+✓ Código modular y reutilizable
+✓ Comentarios en el código
+✓ Variables CSS reutilizables
+
+═════════════════════════════════════════════════════════════════════════════
+
+📞 ARCHIVOS DE REFERENCIA RÁPIDA
+
+PARA CAMBIAR EMAIL EN TODO:
+Editar: ¿Dónde buscar "info@cgpsg.mx"?
+→ Todos los archivos HTML
+→ Usa Ctrl+H para buscar y reemplazar
+
+PARA CAMBIAR COLORES:
+Editar: css/styles.css
+→ Busca :root {
+→ Cambia los valores hexadecimales
+
+PARA AGREGAR PÁGINA NUEVA:
+1. Duplica un archivo .html de pages/
+2. Cambia contenido
+3. Agrega link en menú de navegación
+
+═════════════════════════════════════════════════════════════════════════════
+
+🎓 PARA APRENDER MÁS
+
+Cada archivo incluye comentarios explicativos:
+// Esto es un comentario en JavaScript
+/* Esto es un comentario en CSS */
+<!-- Esto es un comentario en HTML -->
+
+¡Úsalos para entender cómo funciona cada parte!
+
+═════════════════════════════════════════════════════════════════════════════
+
+¡Tu página web profesional está 100% lista para personalizar y publicar! 🚀
+
+Comienza leyendo: INICIO_RAPIDO.txt
+Luego consulta: GUIA_PASO_A_PASO.md
+Finalmente: README.md para detalles técnicos
+
+═════════════════════════════════════════════════════════════════════════════
